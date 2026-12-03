@@ -1,0 +1,12 @@
+Document ID: doc017
+Title: Public Database Release and What It Contains
+
+In May 2016, ICIJ released a searchable database of information from the Panama Papers. The public release included records on nearly 214,000 offshore entities across 21 jurisdictions. It was a selected publication of information, not a release of the entire leaked archive. ICIJ said it did not publish raw documents or personal information en masse.
+
+The database contains information about offshore entities and people associated with them, including owners, proxies and intermediaries when records provided those details. It does not provide the full contents of the leaked archive, such as bank-account details, email exchanges or financial transactions. The public database is therefore useful for exploring reported corporate relationships, but it cannot answer every question that might be asked about the original files.
+
+ICIJ described publication as being in the public interest. It also noted that the public database represented only a fraction of the information contained in the original leak. Users should distinguish the published database from the confidential source material reviewed by journalists.
+
+Sources:
+- ICIJ, ICIJ releases Panama Papers offshore company data: https://www.icij.org/inside-icij/2016/05/icij-releases-panama-papers-offshore-company-data/
+- ICIJ, About the investigation: https://www.icij.org/investigations/panama-papers/about-the-investigation/

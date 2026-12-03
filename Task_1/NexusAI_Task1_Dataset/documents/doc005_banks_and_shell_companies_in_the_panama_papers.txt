@@ -1,0 +1,15 @@
+Document ID: doc005
+Title: Banks and Shell Companies in the Panama Papers
+Document Type: bank_connections
+Reference Date: 2016-04-04
+
+ICIJ reported that more than 500 banks, their subsidiaries and branches registered nearly 15,600 shell companies through Mossack Fonseca. Many of these companies were created from the 1990s onward. HSBC entities accounted for more than 2,300 registrations in the analysis; UBS accounted for more than 1,100. Other named banks included Société Générale, Credit Suisse, Royal Bank of Canada and Commerzbank.
+
+The report described a relationship between UBS and Mossack Fonseca in which bank customers sought offshore companies and the law firm created them. It also described disagreement over responsibility for identifying the beneficial owners behind companies connected with accounts.
+
+These figures and descriptions are specific to ICIJ’s analysis of the leaked records. The report also discusses prior U.S. enforcement actions involving banks, but those events should be kept distinct from what the Panama Papers documents themselves establish.
+
+Source: ICIJ, “Global Banks Team with Law Firms To Help the Wealthy Hide Assets.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/

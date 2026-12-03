@@ -1,0 +1,16 @@
+Document ID: doc013
+Title: Offshore Entities: Interpreting Connections Carefully
+Document Type: concepts
+Reference Date: 2022-05-03
+
+An offshore entity is a company, trust or other legal structure incorporated or registered outside the jurisdiction where its owners or activities may be based. Such structures can have legitimate purposes, including business operations, investment, estate planning or cross-border administration. They can also be used to obscure ownership or facilitate improper activity.
+
+Investigative databases often show relationships such as officer, shareholder, beneficial owner, intermediary or registered address. A connection in a database should be read according to its stated role and date. It does not automatically mean that a person controlled every connected entity, participated in every transaction, or committed a crime.
+
+Names may be duplicated or ambiguous, so identity matching should use supporting attributes rather than name alone. The ICIJ database itself warns users to confirm identities and not infer wrongdoing from inclusion.
+
+Source: ICIJ Offshore Leaks Database “About” and “FAQ.”
+
+Source URLs:
+https://offshoreleaks.icij.org/pages/about
+https://offshoreleaks.icij.org/pages/faq

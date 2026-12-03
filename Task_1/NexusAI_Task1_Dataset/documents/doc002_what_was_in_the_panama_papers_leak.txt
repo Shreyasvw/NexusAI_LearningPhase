@@ -1,0 +1,16 @@
+Document ID: doc002
+Title: What Was in the Panama Papers Leak?
+Document Type: dataset_scope
+Reference Date: 2016-04-03
+
+The leaked material included emails, memos, contracts, spreadsheets, banking records and other internal documents. The core leak contained more than 11.5 million files, totaling approximately 2.6 terabytes, and covered records spanning nearly four decades, from 1977 through the end of 2015.
+
+ICIJ reporting described more than 214,000 offshore entities connected to people and organizations in more than 200 countries and territories. The records were associated with 21 offshore jurisdictions. The files offered evidence about the incorporation and administration of offshore structures, and helped reporters trace connections among entities, intermediaries and clients.
+
+The original leak was not a simple ready-made database: the material included different file formats and required data organization, analysis, collaboration and verification. The figures quoted here describe the Panama Papers investigation and should not be confused with the broader Offshore Leaks Database, which later combined several investigations.
+
+Source: ICIJ, “Explore the Panama Papers Key Figures” and “About the investigation.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/
+https://www.icij.org/investigations/panama-papers/about-the-investigation/

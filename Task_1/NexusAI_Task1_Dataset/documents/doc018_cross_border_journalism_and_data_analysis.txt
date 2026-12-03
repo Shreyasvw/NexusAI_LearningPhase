@@ -1,0 +1,12 @@
+Document ID: doc018
+Title: Cross-Border Journalism and Data Analysis
+
+The Panama Papers investigation depended on a large international collaboration. Süddeutsche Zeitung received the leaked records and shared them with ICIJ, which organized journalists and media partners to investigate the material. ICIJ's account describes reporters working across countries and languages, while its data and research unit indexed, organized and analyzed the files.
+
+The records were large and varied, including emails, spreadsheets, passports and corporate documents. Organizing and searching this material enabled journalists to identify patterns and relationships, then connect database findings with reporting and other evidence. Collaborative platforms helped reporters communicate and share documents across the project.
+
+The investigation illustrates why large leaks can require both technical data work and traditional reporting. A record or database connection may point journalists toward a lead, but contextual investigation is needed before making a claim public.
+
+Sources:
+- ICIJ, About the investigation: https://www.icij.org/investigations/panama-papers/about-the-investigation/
+- ICIJ, The story that rocked the world: https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/

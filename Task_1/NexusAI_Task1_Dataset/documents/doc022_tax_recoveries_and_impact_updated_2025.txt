@@ -1,0 +1,11 @@
+Document ID: doc022
+Title: Tax Recoveries and Impact: Updated Reporting in 2025
+
+In April 2025, ICIJ published a further account of financial recoveries following its offshore investigations. The article said governments had recouped hundreds of millions of dollars more in back taxes and penalties in recent years. ICIJ's updated tally stood at about $1.3 billion based on information it had received from governments, noting that the total likely understated the impact because some governments had not provided updated information.
+
+The report also described differing legal outcomes. It noted that Panama's courts acquitted 28 people, including Mossack Fonseca co-founder Jürgen Mossack, in a money-laundering case connected to allegations involving shell companies in Brazil and Germany. The article emphasizes that accountability outcomes vary across jurisdictions and proceedings.
+
+Amounts and legal status should be tied to the publication date and source. Later reporting may revise totals or describe new outcomes, so this document is a historical snapshot of the 2025 update.
+
+Source:
+- ICIJ, Hundreds of millions more dollars recouped by governments after ICIJ investigations: https://www.icij.org/investigations/panama-papers/hundreds-of-millions-more-dollars-recouped-by-governments-after-icij-investigations/

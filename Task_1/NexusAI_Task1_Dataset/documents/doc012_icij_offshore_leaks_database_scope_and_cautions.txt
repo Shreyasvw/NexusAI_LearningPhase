@@ -1,0 +1,17 @@
+Document ID: doc012
+Title: ICIJ Offshore Leaks Database: Scope and Cautions
+Document Type: database_scope
+Reference Date: 2022-05-03
+
+The ICIJ Offshore Leaks Database combines records from five investigations: Offshore Leaks, Panama Papers, Bahamas Leaks, Paradise Papers and Pandora Papers. It contains more than 810,000 offshore entities and information about people and companies in more than 200 countries and territories. The data covers more than 80 years, with different investigations having different cut-off dates.
+
+The database is a structured representation of connections among entities, officers, intermediaries and addresses. It is not the full raw leak: ICIJ says it does not disclose all raw documents or all personal information. The dataset may contain duplicate or similar names, and inclusion is not an accusation or proof of wrongdoing. Users should verify identities using additional details and consider the time period associated with a record.
+
+This source is especially useful for understanding why the structured database is more suitable for graph exploration than a beginner text-RAG corpus.
+
+Source: ICIJ Offshore Leaks Database “About,” “Data Sources,” and FAQ.
+
+Source URLs:
+https://offshoreleaks.icij.org/pages/about
+https://offshoreleaks.icij.org/pages/data
+https://offshoreleaks.icij.org/pages/faq

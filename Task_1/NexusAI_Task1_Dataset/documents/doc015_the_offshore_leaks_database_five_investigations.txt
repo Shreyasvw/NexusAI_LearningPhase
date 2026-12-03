@@ -1,0 +1,16 @@
+Document ID: doc015
+Title: The Offshore Leaks Database: Five Investigations
+Document Type: investigations_comparison
+Reference Date: 2022-05-03
+
+The ICIJ Offshore Leaks Database brings together information from five major investigations. Offshore Leaks was the first database release, in 2013. Panama Papers data was added in 2016. Bahamas Leaks was added later in 2016. Paradise Papers data, including Appleby and corporate registries, was incorporated in 2017 and 2018. Pandora Papers records were added in 2021 and 2022.
+
+The investigations came from different leaks and service providers, and each has a distinct time coverage. The combined database can be used to explore connections across investigations, but users should check which investigation a record belongs to and the relevant dates.
+
+ICIJ states that the database contains more than 810,000 entities and links people and companies across more than 200 countries and territories. It is a partial public representation of the investigative material, not the entire set of leaked files.
+
+Source: ICIJ Offshore Leaks Database “Data Sources.”
+
+Source URLs:
+https://offshoreleaks.icij.org/pages/data
+https://offshoreleaks.icij.org/pages/about

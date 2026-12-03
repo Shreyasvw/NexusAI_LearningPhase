@@ -1,0 +1,15 @@
+Document ID: doc006
+Title: UBS and Mossack Fonseca: Due-Diligence Dispute
+Document Type: ubs_case
+Reference Date: 2016-04-04
+
+ICIJ’s bank investigation describes a dispute between UBS and Mossack Fonseca concerning offshore shell companies connected to UBS customers. The article recounts that UBS wanted to move away from setting up companies for customers in 2010 amid regulatory pressure. In a meeting in Zurich, the parties disagreed about which organization was responsible for identifying the owners of shell companies associated with secret accounts.
+
+Mossack Fonseca employee Dieter Buchholz said the firm lacked information about some owners because the bank had not supplied it. UBS executive Patrick Küng reportedly challenged the law firm’s compliance with Swiss anti-money-laundering requirements. The article draws on emails and internal records in the leak.
+
+The case is useful for studying accountability across service-provider relationships: banks, law firms and intermediaries may each have compliance responsibilities. A RAG answer should attribute claims to the article and avoid treating a dispute or allegation as a final legal determination.
+
+Source: ICIJ, “Global Banks Team with Law Firms To Help the Wealthy Hide Assets.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/20160404-banks-lawyers-hide-assets/

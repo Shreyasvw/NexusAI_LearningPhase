@@ -1,0 +1,15 @@
+Document ID: doc010
+Title: Mossack Fonseca’s Client-Identification Scramble
+Document Type: compliance_after_leak
+Reference Date: 2018-06-20
+
+A later leak of internal Mossack Fonseca records described the firm’s efforts to identify clients after the Panama Papers disclosures. The article says that after the firm learned of the data breach, employees contacted banks, accountants and lawyers who had introduced clients, trying to fill gaps in client records.
+
+ICIJ reported that the documents showed the firm could not identify the owners of many companies. The article gave examples of gaps in ownership identification among active companies in the British Virgin Islands and Panama. These gaps raised concerns about compliance with know-your-client and due-diligence rules, and could create legal and operational risks for the firm.
+
+The article also describes how intermediaries reacted to repeated requests for identity documents and how the firm’s client relationships deteriorated during the fallout.
+
+Source: ICIJ, “New Panama Papers Leak Reveals Firm’s Chaotic Scramble to Identify Clients, Save Business Amid Global Fallout.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/new-panama-papers-leak-reveals-mossack-fonsecas-chaotic-scramble/

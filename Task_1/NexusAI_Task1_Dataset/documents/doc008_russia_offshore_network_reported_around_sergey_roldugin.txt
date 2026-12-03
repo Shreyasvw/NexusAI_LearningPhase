@@ -1,0 +1,15 @@
+Document ID: doc008
+Title: Russia: Offshore Network Reported Around Sergey Roldugin
+Document Type: russia_case
+Reference Date: 2016-04-03
+
+ICIJ’s reporting described offshore financial transactions involving companies associated with cellist Sergey Roldugin and people connected to Russian President Vladimir Putin. The investigation reported that records showed a network of transactions involving offshore companies and banks, and said the network had moved at least $2 billion.
+
+The article described Roldugin as a close friend of Putin and reported that companies linked to the cellist received payments and were involved in transactions with other companies. It also discussed the possibility, suggested by the records and reporting, that Roldugin acted as a front for other people. Roldugin did not respond to detailed questions in the article; Kremlin spokesperson Dmitry Peskov rejected the reporting and characterized it as an attack.
+
+Careful wording is essential: the article reports connections and investigative conclusions, while Putin’s name was not found in the Mossack Fonseca files discussed. The dataset does not treat these reports as court findings.
+
+Source: ICIJ, “All Putin’s Men: Secret Records Reveal Money Network Tied to Russian Leader.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/20160403-putin-russia-offshore-network/

@@ -1,0 +1,15 @@
+Document ID: doc011
+Title: How the Panama Papers Investigation Was Organized
+Document Type: journalism_method
+Reference Date: 2026-03-31
+
+The Panama Papers investigation began after German investigative reporter Bastian Obermayer received a message from a source offering data. The source requested encrypted communication, avoided face-to-face meetings and warned that disclosure could endanger them. The files were shared with Süddeutsche Zeitung and then with ICIJ and its network of partner journalists.
+
+The records included emails, memos, contracts, spreadsheets and other material. Their volume and international relevance meant the investigation could not be handled by one newsroom alone. ICIJ and partners built a collaborative reporting effort to analyze the leak, verify findings and publish stories across countries.
+
+The project is an example of collaborative investigative journalism: shared data analysis, coordination across news organizations, and local reporting to investigate global financial systems. The source emphasizes the scale of the leak and the need for cooperation.
+
+Source: ICIJ, “The story that rocked the world: Ten years of the Panama Papers, part 1.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/the-story-that-rocked-the-world-ten-years-of-the-panama-papers-part-1/

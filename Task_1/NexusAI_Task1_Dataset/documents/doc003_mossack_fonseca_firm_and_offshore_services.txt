@@ -1,0 +1,16 @@
+Document ID: doc003
+Title: Mossack Fonseca: Firm and Offshore Services
+Document Type: firm_profile
+Reference Date: 2016-04-03
+
+Mossack Fonseca was a Panama-headquartered law firm that specialized in incorporating and administering offshore companies, trusts and foundations. ICIJ reporting describes the firm as a major provider of offshore entities and examines how its corporate structures and intermediary relationships were used by clients seeking financial privacy.
+
+The firm operated internationally and worked with banks, lawyers, accountants, company incorporators and other intermediaries. These intermediaries often acted between the firm and the ultimate clients. The Panama Papers exposed internal records that allowed journalists to examine how the firm handled client relationships and company formation.
+
+The presence of an offshore company does not itself establish illegal conduct. The investigative concern in the reporting was the use of secrecy structures in cases involving alleged tax evasion, corruption, money laundering or concealment of ownership, and whether service providers complied with due-diligence requirements.
+
+Source: ICIJ Panama Papers investigation overview and key-figures methodology.
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/
+https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/

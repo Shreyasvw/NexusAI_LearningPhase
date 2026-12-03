@@ -1,0 +1,12 @@
+Document ID: doc025
+Title: Offshore Records: Cautions and Verification
+
+ICIJ's Offshore Leaks Database is a searchable collection of information drawn from several journalistic investigations. The database is not a complete registry of all offshore entities and does not expose every underlying source document. Some information may be incomplete, duplicated, outdated or changed over time.
+
+ICIJ cautions that legitimate uses exist for offshore companies and trusts. Inclusion in the database is not intended to imply that a person or entity engaged in illegal or improper conduct. Names may be identical or similar, so identity should be checked using additional identifying information such as addresses or other attributes.
+
+A database connection is a lead, not a conclusion. Responsible interpretation requires checking the entity, role, source investigation, dates and supporting reporting. For a RAG system, this means answers should preserve qualifiers, cite the relevant document and avoid inferring guilt from a name match or offshore association.
+
+Sources:
+- ICIJ Offshore Leaks Database, About: https://offshoreleaks.icij.org/pages/about
+- ICIJ Offshore Leaks Database, FAQ: https://offshoreleaks.icij.org/pages/faq

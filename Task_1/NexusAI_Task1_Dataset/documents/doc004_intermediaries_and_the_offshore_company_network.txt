@@ -1,0 +1,15 @@
+Document ID: doc004
+Title: Intermediaries and the Offshore Company Network
+Document Type: intermediaries
+Reference Date: 2017-01-31
+
+ICIJ’s analysis of the Panama Papers found that Mossack Fonseca worked with more than 14,000 banks, law firms, company incorporators and other middlemen to establish companies, foundations and trusts for customers. Intermediaries were important because they connected clients to the offshore service provider and could help arrange corporate structures.
+
+The firm’s internal client database categorized intermediaries by country. ICIJ used those categories when analyzing the network. The leak illustrates why an offshore-company investigation often involves multiple layers: the entity, its directors or shareholders, the service provider, and the intermediary that introduced or represented the client.
+
+The existence of an intermediary relationship is a factual connection, not proof of criminality. Investigators must distinguish documented roles from assumptions about intent or beneficial ownership.
+
+Source: ICIJ, “Explore the Panama Papers Key Figures.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/explore-panama-papers-key-figures/

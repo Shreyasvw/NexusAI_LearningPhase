@@ -1,0 +1,16 @@
+Document ID: doc001
+Title: Panama Papers Investigation Overview
+Document Type: overview
+Reference Date: 2016-04-03
+
+The Panama Papers was a cross-border investigative project based on a large collection of confidential records from the Panamanian law firm Mossack Fonseca. The International Consortium of Investigative Journalists (ICIJ), Süddeutsche Zeitung and more than 100 media partners analyzed the material. The leak contained 11.5 million files and exposed offshore connections involving politicians, public officials, business figures and other people in many countries.
+
+The project examined how offshore companies and other structures can be used to hold assets, obscure ownership and move money. The reporting did not mean that every offshore entity or every person named had committed wrongdoing. Offshore structures can have legitimate uses; allegations and findings must be assessed individually and with evidence.
+
+The investigation became notable both for its subject matter and for the scale of international collaboration needed to analyze the records. Its reporting led to public scrutiny, political consequences and inquiries in multiple countries.
+
+Source: ICIJ, “About the investigation: The Panama Papers.”
+
+Source URLs:
+https://www.icij.org/investigations/panama-papers/about-the-investigation/
+https://www.icij.org/investigations/panama-papers/

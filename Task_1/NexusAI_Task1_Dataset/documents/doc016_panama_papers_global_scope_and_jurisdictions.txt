@@ -1,0 +1,12 @@
+Document ID: doc016
+Title: Panama Papers: Global Scope and Jurisdictions
+
+The Panama Papers investigation analyzed records connected to Mossack Fonseca, a law firm headquartered in Panama that created offshore entities for clients. The leaked records described entities and relationships spanning many countries and jurisdictions. ICIJ reported that its analysis identified more than 214,000 offshore companies connected to people in more than 200 countries and territories. The files covered 21 offshore jurisdictions and included emails, financial spreadsheets, passports and corporate records.
+
+The incorporation location of an entity did not necessarily match the country where people connected to it lived or operated. ICIJ's reporting and the database therefore describe an international network rather than a set of companies located only in Panama. A 2016 IMF report summarized the jurisdiction distribution of entities in the leak and noted that a large share were incorporated outside Panama, including many in the British Virgin Islands.
+
+These figures describe the records examined by journalists and should not be interpreted as proof that every entity or person was involved in illegal activity.
+
+Sources:
+- ICIJ, About the investigation: https://www.icij.org/investigations/panama-papers/about-the-investigation/
+- IMF, Panama: 2016 Article IV Consultation, Box 2: https://www.imf.org/external/pubs/ft/scr/2016/cr16337.pdf
