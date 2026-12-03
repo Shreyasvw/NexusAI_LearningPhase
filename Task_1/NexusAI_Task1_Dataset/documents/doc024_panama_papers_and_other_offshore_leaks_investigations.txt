@@ -1,0 +1,12 @@
+Document ID: doc024
+Title: Panama Papers and Other Offshore Leaks Investigations
+
+The Panama Papers is one investigation associated with Mossack Fonseca records published in 2016. The ICIJ Offshore Leaks Database brings together information from five investigations: Offshore Leaks, Panama Papers, Bahamas Leaks, Paradise Papers and Pandora Papers. The projects involved different leaks, service providers, source records and publication periods.
+
+The Panama Papers data came from Mossack Fonseca. Other investigations drew on different providers or sources, including corporate registries and offshore service firms. The combined database is useful for exploring relationships across investigations, but a user must check which investigation and source dataset a record belongs to.
+
+A record from Pandora Papers or Paradise Papers should not be described as a Panama Papers record simply because it appears in the same search interface. Dataset labels and provenance are important when building citations or interpreting results.
+
+Sources:
+- ICIJ Offshore Leaks Database, Data Sources: https://offshoreleaks.icij.org/pages/data
+- ICIJ Offshore Leaks Database, About: https://offshoreleaks.icij.org/pages/about
