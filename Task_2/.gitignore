@@ -1,0 +1,8 @@
+.env
+chroma_db/
+corpus.json
+queries.json
+venv/
+__pycache__/
+*.pyc
+data/

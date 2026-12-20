@@ -1,0 +1,12 @@
+# Task 2: single research agent over MultiHop-RAG (LangChain / LangGraph)
+langchain
+langchain-google-genai
+langchain-text-splitters
+langgraph
+chromadb
+sentence-transformers
+rank-bm25
+datasets
+python-dotenv
+openai          # only needed for phase1_agent_loop.py (the framework-free loop)
+# Optional alternative LLM provider: langchain-groq
