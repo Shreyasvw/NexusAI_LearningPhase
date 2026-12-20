@@ -5,7 +5,7 @@ A single AI agent (LangChain `create_agent`, running on LangGraph) that answers 
 - **Dataset:** [MultiHop-RAG](https://github.com/yixuantt/MultiHop-RAG) (Tang & Yang, COLM 2024): 609 news articles (Sep-Dec 2023) and 2,556 multi-hop questions with gold answers and gold evidence. License: ODC-BY. The data is downloaded by a script and is not stored in this repo.
 - **LLM:** Gemini (`gemini-3.5-flash-lite`) by default; any LangChain chat model works via `--model provider:model`.
 - **Retrieval:** ChromaDB (dense, `BAAI/bge-small-en-v1.5`) + BM25, merged with Reciprocal Rank Fusion.
-- **Demo video:** https://drive.google.com/drive/folders/1oy56vo6YW9owizkPBvNaHL08CYXwx9QT?usp=drive_link
+- **Demo video:** https://drive.google.com/drive/folders/1BHAzCB51JlqzR9cMhPi1QhbKGh5Dja0g?usp=drive_link
 
 ## Setup
 
