@@ -247,6 +247,8 @@ Next steps: (1) rerun the end-to-end benchmark with hybrid retrieval; (2) add a 
 | `docs/images/` | Evaluation and interface screenshots used in this README |
 | `.env.example` | Template for the API key (never commit the real `.env`) |
 
+Video Demo : https://drive.google.com/drive/folders/1BHAzCB51JlqzR9cMhPi1QhbKGh5Dja0g?usp=sharing
+
 ## Attribution
 
 Documents are original summaries prepared for this task from ICIJ reporting and an IMF country report; cite the [International Consortium of Investigative Journalists](https://www.icij.org/) and the linked source pages when reusing them. The ICIJ Offshore Leaks Database is under the Open Database License, with contents under Creative Commons Attribution-ShareAlike.
